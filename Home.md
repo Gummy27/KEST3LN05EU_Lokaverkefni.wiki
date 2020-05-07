@@ -1,1 +1,1 @@
-Velkominn í wiki síðuna fyrir lokaverkefni Linux Kerfistjórnar.
+Velkominn í wiki síðuna fyrir lokaverkefni Linux Kerfistjórnar. Til hægri eru hlekkir af útskýringa síðum sem hefur kóða og útskýringar á hverju þrepi.
