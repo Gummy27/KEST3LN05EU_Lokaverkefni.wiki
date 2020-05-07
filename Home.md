@@ -1,0 +1,1 @@
+Velkominn í wiki síðuna fyrir lokaverkefni Linux Kerfistjórnar.
