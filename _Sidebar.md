@@ -8,3 +8,6 @@
 1. [Weekly backups](https://github.com/Gummy27/KEST3LN05EU_Lokaverkefni/wiki/Weekly-backups)
 1. [Setting up NTP](https://github.com/Gummy27/KEST3LN05EU_Lokaverkefni/wiki/Configuring-NTP)
 1. [Setting up syslog](https://github.com/Gummy27/KEST3LN05EU_Lokaverkefni/wiki/Syslog)
+1. Postfix        (Couldn't finish)
+1. Shared Printers(Couldn't finish)
+
