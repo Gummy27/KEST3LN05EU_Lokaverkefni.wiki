@@ -6,3 +6,4 @@
 1. [Adding users with a script](https://github.com/Gummy27/KEST3LN05EU_Lokaverkefni/blob/master/auto-user-add.py)
 1. [MySql database](https://github.com/Gummy27/KEST3LN05EU_Lokaverkefni/wiki/Sql-Database)
 1. [Weekly backups](https://github.com/Gummy27/KEST3LN05EU_Lokaverkefni/wiki/Weekly-backups)
+1. [Setting up NTP](https://github.com/Gummy27/KEST3LN05EU_Lokaverkefni/wiki/Configuring-NTP)
