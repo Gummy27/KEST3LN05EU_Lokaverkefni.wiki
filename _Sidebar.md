@@ -11,5 +11,6 @@
 1. Postfix        (Couldn't finish)
 1. Shared Printers(Couldn't finish)
 1. [SSH connection](https://github.com/Gummy27/KEST3LN05EU_Lokaverkefni/wiki/SSH-Login)
+1. [All open ports](https://github.com/Gummy27/KEST3LN05EU_Lokaverkefni/wiki/All-open-ports)
 
 
