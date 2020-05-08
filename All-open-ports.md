@@ -1,0 +1,1 @@
+![alt text](https://github.com/Gummy27/KEST3LN05EU_Lokaverkefni/blob/master/Nmap.PNG)
